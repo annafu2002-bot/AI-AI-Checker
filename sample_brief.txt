@@ -1,0 +1,22 @@
+UNITED STATES DISTRICT COURT
+SOUTHERN DISTRICT OF NEW YORK
+
+[ILLUSTRATIVE DEMO BRIEF — modeled on the filing at issue in Mata v. Avianca, Inc., No. 22-cv-1461 (S.D.N.Y. 2023). Contains deliberately planted errors for testing AI-AI Checker.]
+
+PLAINTIFF'S MEMORANDUM OF LAW IN OPPOSITION TO DEFENDANT'S MOTION TO DISMISS
+
+I. The Convention Governs Plaintiff's Claim
+
+Plaintiff's claims arise from an injury sustained on an international flight and are governed by the Montreal Convention, the successor to the Warsaw Convention. The Supreme Court has held that the Warsaw Convention precludes a passenger from maintaining an action for personal injury damages under local law when the claim does not satisfy the conditions for liability under the Convention. El Al Israel Airlines, Ltd. v. Tsui Yuan Tseng, 525 U.S. 155, 176 (1999).
+
+Liability under Article 17 arises only if a passenger's injury is caused by "an unexpected or unusual event or happening that is external to the passenger." Air France v. Saks, 470 U.S. 392, 405 (1985). That definition "should be flexibly applied after assessment of all the circumstances surrounding a passenger's injuries." Id. at 396. Indeed, any injury that occurs on board the aircraft constitutes an accident, regardless of whether it results from the normal operation of the aircraft. See id. at 406.
+
+Courts construing the Convention have long emphasized that its "paramount purpose is to protect passengers, and its provisions must be read liberally in their favor." Zicherman v. Korean Air Lines Co., 516 U.S. 217, 226 (1996).
+
+II. Plaintiff's Claim Is Timely
+
+The Convention's two-year limitations period is tolled while a carrier's bankruptcy stay is in effect. Varghese v. China Southern Airlines Co., 925 F.3d 1339, 1345 (11th Cir. 2019). The Supreme Court has endorsed this rule. Miller v. United Airlines, Inc., 499 U.S. 530, 535 (1991) (holding that a carrier's bankruptcy filing tolls the Convention's limitations period). State courts agree. See Martinez v. Delta Air Lines, Inc., 2019 WL 4639462, at *3 (Tex. App. Sept. 25, 2019).
+
+III. Conclusion
+
+Because the Convention's central aim is uniformity in the rules governing claims arising from international air transportation, Tseng, 525 U.S. at 169, the motion to dismiss should be denied.
